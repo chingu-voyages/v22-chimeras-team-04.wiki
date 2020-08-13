@@ -13,7 +13,7 @@ Sprint 2 will begin on monday <br>
 
 ## 2nd Meeting Agenda
 * Finalizing the tech stack / css framework? 
-* Diemention - "At the meeting we can decide the creation of new one, and how the group shall use it for configuration and testing purposes."
+* Diemention - "At the meeting we can decide the creation of new one (gmail acc), and how the group shall use it for configuration and testing purposes."
 * Peer review would be great at least as far as possible.
 * expanding backlog
 * assigning issues
