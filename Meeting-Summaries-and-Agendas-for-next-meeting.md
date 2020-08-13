@@ -12,7 +12,7 @@ Sprint 2 will begin on monday <br>
 @makneta may I ask you to look a bit into css frameworks and maybe suggest us 3 to decide on till sunday, which you think are appropriate for the project? <br>
 
 ## 2nd Meeting Agenda
-Finalizing the tech stack / css framework? <br>
-Diemention - "At the meeting we can decide the creation of new one, and how the group shall use it for configuration and testing purposes." <br>
-Peer review would be great at least as far as possible.
+* Finalizing the tech stack / css framework? 
+* Diemention - "At the meeting we can decide the creation of new one, and how the group shall use it for configuration and testing purposes."
+* Peer review would be great at least as far as possible.
  
