@@ -1,0 +1,1 @@
+On this site we define the Minimum Viable Product for our Project
